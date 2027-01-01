@@ -23,4 +23,5 @@ Platform
 
 Download
 
-Coming soon.
+Here are the releases:
+https://github.com/flokha16-de/TriDeck/releases
