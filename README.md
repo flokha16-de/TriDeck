@@ -17,7 +17,7 @@ Features
 Platform
 
 - Android
-- Windows (maybe)
+- Linux
 
 ---
 
